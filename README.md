@@ -1,7 +1,7 @@
 # The Unsigned Opinion
 
 
-A Harvard STAT 236 project on authorship attribution for unsigned U.S. Supreme Court opinions. The analyses compare the language of per curiam opinions with signed opinions by candidate justices.
+Harvard STAT 236 final project on authorship attribution for unsigned U.S. Supreme Court opinions. The analyses compare the language of per curiam opinions with signed opinions by candidate justices.
 
 
 ## Notebooks
